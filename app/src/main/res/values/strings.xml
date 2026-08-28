@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LORD LOCK</string>
+    <string name="accessibility_description">Detects when a protected app is opened so LORD LOCK can display its lock screen.</string>
+</resources>
